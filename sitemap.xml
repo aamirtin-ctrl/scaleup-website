@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://scaleupflex.com/blog.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -202,6 +202,12 @@
   <url>
     <loc>https://scaleupflex.com/blog/how-much-does-commercial-rent-go-up-each-year.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scaleupflex.com/blog/how-is-a-commercial-lease-different-from-a-residential-lease.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
